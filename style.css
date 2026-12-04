@@ -19,7 +19,8 @@ background-color: blue
 ;
 }
 img{
-  border: 5px solid black;
+    border-radius: 8%;
+  border: 11px solid black;
 width: 440px;
 height: 440px;
 display: block;
