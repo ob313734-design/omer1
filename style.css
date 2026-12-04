@@ -1,0 +1,29 @@
+p
+{
+color: #a31010;
+    text-align: center;
+    font-size: 31px;
+}
+
+body{
+background-color: blueviolet;
+
+
+
+}
+h1{
+color: bisque;
+font-size: 50px;
+text-align: center;
+background-color: blue
+;
+}
+img{
+  border: 5px solid black;
+width: 440px;
+height: 440px;
+display: block;
+margin-left: auto;
+margin-right: auto;
+
+}
